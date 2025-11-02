@@ -1,0 +1,28 @@
+
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #fafafa;
+  color: #333;
+}
+
+.content { 
+   padding: 5%; 
+}
+
+.title {
+    color: #e09d3f;
+    font-size: 2em;
+    border-bottom: double 5px #FFC778;
+}
+
+.sub-title {
+    font-size: 1.4em;
+    padding: 0.25em 0.5em;
+    color: #494949;
+    background: transparent;
+    border-left: solid 5px #e7a64c;
+}
